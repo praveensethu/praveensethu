@@ -1,0 +1,15 @@
+# The demo files are tracked. Real issues and editorial work belong in a separate private copy.
+dist/media/*
+dist/edition.js
+dist/issues.js
+dist/tamil.js
+dist/media.js
+published-hashes.json
+private/
+originals/
+.env*
+*.zip
+*.tar.gz
+*.log
+.openai/
+.DS_Store

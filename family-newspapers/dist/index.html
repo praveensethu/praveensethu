@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="Family Newspaper. A monthly family newspaper of stories, photos and home movies, in English and Tamil.">
+  <meta name="robots" content="noindex, noarchive, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fcfbf7">
+  <meta property="og:title" content="Family Newspaper">
+  <meta property="og:description" content="Our monthly family newspaper, with stories, photographs and home movies.">
+  <meta property="og:type" content="website">
+  <title>Family Newspaper</title>
+  <link rel="icon" type="image/svg+xml" href="emblem.svg">
+  <link rel="preload" href="fonts/BodoniModa_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/PlayfairDisplay_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="paper.css">
+  <link rel="stylesheet" href="editions.css">
+  <script defer src="edition.js"></script>
+  <script defer src="issues.js"></script>
+  <script defer src="tamil.js"></script>
+  <script defer src="media.js"></script>
+  <script defer src="paper.js"></script>
+</head>
+<body>
+<a class="skip" href="#paper">Skip to the newspaper</a>
+<div class="sheet">
+<header>
+  <div class="bar">
+    <label class="month"><span data-icon="calendar"></span><span id="date"></span><span data-icon="down"></span><select id="month" aria-label="Choose monthly edition"></select></label>
+    <label class="month format"><span data-icon="paper"></span><span id="format-name"></span><span data-icon="down"></span>
+      <select id="format" aria-label="Newspaper format">
+        <optgroup label="English">
+        <option value="hindu">The Hindu</option><option value="deccan">Deccan Chronicle</option><option value="times">The Times of India</option></optgroup>
+        <optgroup label="தமிழ்">
+        <option value="thanthi">தினத்தந்தி · Daily Thanthi</option><option value="malar">தினமலர் · Dinamalar</option>
+        <option value="mani">தினமணி · Dinamani</option><option value="karan">தினகரன் · Dinakaran</option></optgroup>
+      </select></label>
+      <div class="motto">A family monthly</div>
+    <div class="actions">
+      <button id="language" lang="ta">தமிழ்</button>
+      <button id="mode"><span data-icon="moon"></span></button>
+      <button data-print aria-label="Print this page" title="Print this page"><span data-icon="print"></span><span class="print-label">Print</span></button>
+      <button data-share title="Share this page"><span data-icon="share"></span><span class="share-label">Share</span></button>
+    </div>
+  </div>
+  <a id="logo" class="mast" aria-label="Family Newspaper, front page" href="#">
+    <span id="mast-a">Family</span><img src="emblem.svg" width="160" height="108" alt=""><span id="mast-b">News</span>
+  </a>
+  <div class="navrow"><div id="volume"></div><nav id="sections" aria-label="Newspaper sections"></nav><div class="price">One filter coffee</div></div>
+</header>
+<main id="paper" tabindex="-1"></main>
+<noscript>Please turn on JavaScript to read the monthly editions and open the photo and video archive.</noscript>
+<footer>
+  <div><a href="#" id="footTitle">Family Newspaper</a><span>A family monthly</span></div>
+  <div class="footlinks"><a href="#archive">Past issues</a><a href="#family">Our family</a><button data-top>Back to top</button></div>
+</footer>
+</div>
+<dialog id="light" aria-label="Photo and video viewer">
+  <div class="viewer">
+    <div class="lightbar"><span id="count"></span><span class="lightactions"><button data-share aria-label="Share this moment" title="Share this moment"><span data-icon="share"></span><span class="share-label">Share</span></button><button data-close aria-label="Close viewer" title="Close"><span data-icon="x"></span></button></span></div>
+    <div class="stage"><button aria-label="Previous item" data-step="-1"><span data-icon="prev"></span></button><div id="frame"></div><button aria-label="Next item" data-step="1"><span data-icon="next"></span></button></div>
+    <div class="footnote"><div><div id="media-title"></div><div id="caption" aria-live="polite"></div></div><div id="related"></div></div>
+  </div>
+</dialog>
+<dialog id="sharing" aria-label="Share this page"><button class="close" data-share-close aria-label="Close share dialog"><span data-icon="x"></span></button><h2>Share this page</h2><p>Anyone with the link can view the newspaper.</p><label for="linkbox">Public link</label><div class="copy"><input id="linkbox" readonly><button data-copy>Copy link</button></div><div role="status" id="copied"></div></dialog>
+
+</body>
+</html>
